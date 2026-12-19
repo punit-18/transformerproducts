@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://transformerproducts.in/sitemap.xml
