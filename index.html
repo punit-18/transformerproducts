@@ -74,13 +74,42 @@
 <section class="section enquiry-section" id="enquiry">
   <div class="container enquiry-grid">
     <div><p class="eyebrow dark">GET IN TOUCH</p><h2>Looking for a<br>transformer product?</h2><p class="muted">Share your phone number or email address. We’ll provide a simple way to follow up on your enquiry.</p></div>
-    <form class="enquiry-form" data-enquiry-form>
-      <label for="phone">Phone number <span>(optional)</span></label><input id="phone" name="phone" type="tel" placeholder="Enter your phone number" autocomplete="tel">
-      <label for="email">Email address <span>(optional)</span></label><input id="email" name="email" type="email" placeholder="Enter your email address" autocomplete="email">
-      <p class="form-hint">Please provide at least one contact method.</p>
-      <button class="button button-primary" type="submit">Submit Enquiry <span>→</span></button>
-      <p class="form-status" aria-live="polite">Enquiry submission will be activated when the separate contact email/form service is configured.</p>
-    </form>
+<form class="enquiry-form"
+      action="https://api.web3forms.com/submit"
+      method="POST">
+
+  <input type="hidden" name="access_key"
+         value="2c20816a-3d00-4267-95be-772703427928">
+
+  <input type="hidden" name="subject"
+         value="New Enquiry - TransformerProducts.in">
+
+  <input type="hidden" name="from_name"
+         value="TransformerProducts Website">
+
+  <input type="checkbox" name="botcheck"
+         style="display:none">
+
+  <label for="phone">Phone number</label>
+  <input id="phone" name="phone" type="tel"
+         placeholder="Enter your phone number">
+
+  <label for="email">Email address</label>
+  <input id="email" name="email" type="email"
+         placeholder="Enter your email address">
+
+  <label for="product">Product interested in</label>
+  <input id="product" name="product"
+         placeholder="Enter product name">
+
+  <label for="message">Enquiry details</label>
+  <textarea id="message" name="message"
+            placeholder="Tell us what you need"></textarea>
+
+  <button class="button button-primary" type="submit">
+    Submit Enquiry →
+  </button>
+</form>
   </div>
 </section>
 </main>
